@@ -1,0 +1,19 @@
+Microservice 1: Data-Driven Microservice
+Perform CRUD operations (Get, Post, Put, Delete) on a record.
+Example: Use a "medical research program" and "research participants" as Master and Child records.
+Record elements should include date fields, number fields, String fields, and a File Attachment.
+Microservice 2: AMQ Operations
+Perform both producer and receiver operations.
+On invoking a delete request on Microservice 1, send a message to this microservice, which in turn puts the message in a queue.
+The sent message should then be echoed by the AMQ receiver.
+
+Security and Best Practices
+Implement user authentication.
+Adhere to best practices for secure data/file handling, including file upload, input validation, and sanitization to prevent SQL injection and other common vulnerabilities.
+Logging and Observability
+Use Log4j2 framework for logging.
+Implement an open-source observability framework if possible.
+Transaction Management
+Use declarative transaction management of Spring.
+
+Above micro services can be demonstrated using Postman.
